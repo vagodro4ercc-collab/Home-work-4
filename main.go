@@ -19,3 +19,28 @@ func updateNumber(n *int) {
 
 	*n = *n + 10
 }
+
+func first() {
+
+	defer func() {
+		err := recover()
+		if err != nil {
+			fmt.Println("panika", err)
+		}
+	}()
+
+	second()
+}
+
+func second() {
+	third()
+}
+
+func third() {
+	panic("slomal")
+}
+
+func myFunc() {
+	first()
+	fmt.Println("rabotaet")
+}
