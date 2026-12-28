@@ -44,3 +44,15 @@ func myFunc() {
 	first()
 	fmt.Println("rabotaet")
 }
+
+func reverseInteger(n int) int {
+	var res int
+
+	for n != 0 {
+		lastDigit := n % 10
+		res = res*10 + lastDigit
+		n = n / 10
+	}
+
+	return res
+}
