@@ -8,6 +8,12 @@ func main() {
 	fmt.Println("updateNumber:", x)
 
 	fmt.Println("fib(6):", fib(6))
+
+	res := 22
+	fmt.Println(reverseInteger, "res:", res)
+
+	myFunc()
+	fmt.Println(myFunc)
 }
 func fib(n int) int {
 	if n <= 1 {
